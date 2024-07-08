@@ -30,7 +30,7 @@ _(this page is a work in progress)_
 
 ## Extra Holdable Interactions Controller
 
-## Boost Orb
+## GD Boost Orb
 
 ## Plutonium Text System
 
