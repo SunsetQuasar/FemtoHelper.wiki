@@ -1,37 +1,35 @@
-# Entities
-
 Below are the custom entities included in Femto Helper, along with descriptions of their parameters:
 
 _(this page is a work in progress)_
 
-## Custom Speed Rotate Spinner
+# Custom Speed Rotate Spinner
 
-## Custom Fake Crystal Heart
+# Custom Fake Crystal Heart
 
-## Custom Parallax Big Waterfall
+# Custom Parallax Big Waterfall
 
-## Particle Emitter / Remote Particle Emitter Activator
+# Particle Emitter / Remote Particle Emitter Activator
 
-## Oshiro Caller / Oshiro Repeller
+# Oshiro Caller / Oshiro Repeller
 
-## Custom Moon Creature
+# Custom Moon Creature
 
-## Custom Wind Flag
+# Custom Wind Flag
 
-## Polyhedron Wireframe
+# Polyhedron Wireframe
 
-## Backdrop Wind Controller
+# Backdrop Wind Controller
 
-## Custom Summit Checkpoint
+# Custom Summit Checkpoint
 
-## SMW Block
+# SMW Block
 
-## SMW Fish
+# SMW Fish
 
-## Extra Holdable Interactions Controller
+# Extra Holdable Interactions Controller
 
-## GD Boost Orb
+# GD Boost Orb
 
-## Plutonium Text System
+# Plutonium Text System
 
-## Vital Drain Controller / Vital Safety Trigger
+# Vital Drain Controller / Vital Safety Trigger
