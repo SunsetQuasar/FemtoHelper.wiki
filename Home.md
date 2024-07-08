@@ -1,5 +1,3 @@
-# FemtoHelper
-
 **Welcome to the Femto Helper wiki!**
 
 Femto Helper (or FemtoHelper) is sunsetquasar's main contribution to the Celeste modding community.
