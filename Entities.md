@@ -48,7 +48,7 @@ A custom version of the vanilla Big Waterfall entity. Comes in BG and FG version
 ### Parameters
 - **Layer**
 
-    Determines if the waterfall is on the background or foreground layer; Foreground waterfalls distort entities behind it.
+    Determines if the waterfall is on the background or foreground layer; Foreground waterfalls produce sound and distort entities behind it.
 
     ![image](https://github.com/SunsetQuasar/FemtoHelper/assets/35577804/975ff66e-a904-440a-a451-8a01a14893f6)
 
